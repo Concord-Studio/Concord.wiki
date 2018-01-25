@@ -22,7 +22,7 @@ Gets the component from the Entity.
 `hasComponent = entity:has(Component)`
 Returns if the Entity has the Component.
 
-# Examples
+### Examples
 
 ```lua
 -- Acquiring the Entity module
