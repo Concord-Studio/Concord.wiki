@@ -38,6 +38,6 @@ myEntity:check()
 -- Example:
 myEntity:give(FooComponent, "foo")
 myEntity:give(BarComponent, "bar")
-myEntity:remove(FooBarComponent")
+myEntity:remove(FooBarComponent)
 myEntity:check()
 ```
