@@ -41,7 +41,7 @@ local myEntity = Entity()
 local myEntity = Entity.new()
 
 -- Creating some dummy Components for demonstrational purposes
-local MyComponent = Component()
+local MyComponent  = Component()
 local FooComponent = Component(function(e, foo)
   e.foo = foo
 end)
