@@ -62,7 +62,6 @@ print(position.x, position.y) -- 100, 0
 Position.translate(position, 0, 50)
 print(position.x, position.y) -- 100, 50
 
-
 -- If no populate function is specified, the Component will be a singleton instead, returning 'true' instead of a Bag.
 local isVisible = Component()
 myEntity:give(isVisible)
