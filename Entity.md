@@ -7,6 +7,10 @@ Components are attached _to_ Entities.
 Systems run _on_ Entities.
 
 ### API
+`entity = Entity()`
+`entity = Entity.new()`
+Creates a new Entity.
+
 `self = entity:give(Component, v1, v2, ...)`
 Gives the Entity a new Component.
 
@@ -37,7 +41,7 @@ local myEntity = Entity()
 local myEntity = Entity.new()
 
 -- Attaching a Component to an Entity
-myEntity:give(myComponent, value_1, value_2, ...)
+myEntity:give(myComponent, v1, v2, ...)
 
 -- Removing a Component from an Entity
 myEntity:remove(myComponent)
