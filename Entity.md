@@ -1,7 +1,10 @@
 # Entity
 
 The Entity is the core of your objects.
-Components are attached to Entities, and systems run on Entities.
+Their main purpose is to be a collection of Components.
+
+Components are attached _to_ Entities.
+Systems run _on_ Entities.
 
 ### API
 `self = entity:give(Component, v1, v2, ...)`
