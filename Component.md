@@ -4,7 +4,7 @@
 1. Components. These are custom defined constructors for:
 2. Data bags. These hold the data and are attached to entities.
 
-In this explanation, "Components" will refer to the constructors, while "Bags" will refer to the created data bags from them.
+In this explanation, "Components" will refer to the constructors, while "Bags" will refer to the data bags created from them.
 
 ***
 
