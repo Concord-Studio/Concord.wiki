@@ -1,10 +1,10 @@
 # Component
 
-**Note:**  For efficieny sake components come in 2 types:
+**Note:**  For efficieny sake Components come in 2 types:
 1. Components. These are custom defined constructors for:
 2. Data bags. These hold the data and are attached to entities.
 
-In this explanation, "Component" will refer to the constructors, while "Bag" will refer to the created data bags from them.
+In this explanation, "Components" will refer to the constructors, while "Bags" will refer to the created data bags from them.
 
 ***
 
