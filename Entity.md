@@ -13,9 +13,6 @@ Removed a Component from the Entity.
 `self = entity:check()`
 Re-pools the Entity. Call this afer :give'ing or :remove'ing Components.
 
-`self = entity:destroy()`
-Removes the Entity from it's Instance.
-
 `component = entity:get(Component)`
 Gets the component from the Entity.
 
@@ -55,8 +52,4 @@ print(myEntity:has(FooBarComponent)) -- false
 print(myEntity:get(FooComponent)) --[[ {
   foo = "foo",
 } ]]
-
--- Destroying the Entity
-myEntity:destroy()
-myEntity = nil
 ```
