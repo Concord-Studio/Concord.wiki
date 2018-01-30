@@ -40,6 +40,15 @@ local myEntity = Entity()
 -- Or
 local myEntity = Entity.new()
 
+-- Creating some dummy Components for demonstrational purposes
+local MyComponent = Component()
+local FooComponent = Component(function(e, foo)
+  e.foo = foo
+end)
+local BarComponent = Component(function(e, bar)
+  e.bar = bar
+end)
+
 -- Attaching a Component to an Entity
 myEntity:give(myComponent, v1, v2, ...)
 
@@ -49,14 +58,14 @@ myEntity:remove(myComponent)
 -- Call check when finalizing your changes
 myEntity:give(FooComponent, "foo")
 myEntity:give(BarComponent, "bar")
-myEntity:remove(FooBarComponent)
+myEntity:remove(FooComponent)
 myEntity:check()
 
 -- Has and Get examples
-print(myEntity:has(FooComponent)) -- true
-print(myEntity:has(FooBarComponent)) -- false
+print(myEntity:has(FooComponent)) -- false
+print(myEntity:has(BarComponent)) -- true
 
-print(myEntity:get(FooComponent)) --[[ {
-  foo = "foo",
+print(myEntity:get(BarComponent)) --[[ {
+  bar = "bar",
 } ]]
 ```
