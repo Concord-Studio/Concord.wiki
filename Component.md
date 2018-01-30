@@ -15,8 +15,11 @@ Generally, each Entity will have it's own Bag from a Component.
 Components may contain functionality to modify their own values as well. Bags can optionally inherit these.
 
 ### API
-`component = Component(populate, inherit)`
-`component = Component.new(populate, inherit)`
+```
+component = Component(populate, inherit)
+-- Or
+component = Component.new(populate, inherit)
+```
 
 Creates a new Component.
 
