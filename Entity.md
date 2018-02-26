@@ -6,15 +6,17 @@ Entities are collections of Components.
 
 `entity = Entity.new()` Alternative constructor.
 
-`self = entity:give(Component, v1, v2, ...)` Gives the Entity a new Component.
+`entity:give(Component, v1, v2, ...)` Gives the Entity a new Component.
 
-`self = entity:remove(Component)` Removes a Component from the Entity.
+`entity:remove(Component)` Removes a Component from the Entity.
 
-`self = entity:apply()` Applies the changes from :give'ing and :remove'ing.
+`entity:apply()` Applies the changes from :give'ing and :remove'ing.
 
 `component = entity:get(Component)` Gets the component from the Entity.
 
 `hasComponent = entity:has(Component)` Returns true if the Entity has the Component.
+
+**Chaining:** :give, :remove and :apply return the entity, and thus can be chained.
 
 ### Examples
 
@@ -30,9 +32,9 @@ local BarComponent = Component(function(e, bar) e.bar = bar end)
 -- Attaching and removing a Component from an Entity
 -- Call :apply when finalizing your changes
 myEntity:give(FooComponent, "foo")
-myEntity:give(BarComponent, "bar")
-myEntity:remove(FooComponent)
-myEntity:apply()
+:give(BarComponent, "bar")
+:remove(FooComponent)
+:apply()
 
 -- Has and Get examples
 print(myEntity:has(FooComponent)) -- false
@@ -40,3 +42,8 @@ print(myEntity:has(BarComponent)) -- true
 
 local barComponent = myEntity:get(BarComponent)
 ```
+
+# Notes
+
+## Entity:apply()
+
