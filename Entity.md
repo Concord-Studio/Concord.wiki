@@ -28,11 +28,11 @@ local FooComponent = Component(function(e, foo) e.foo = foo end)
 local BarComponent = Component(function(e, bar) e.bar = bar end)
 
 -- Attaching and removing a Component from an Entity
--- Call check when finalizing your changes
+-- Call :apply when finalizing your changes
 myEntity:give(FooComponent, "foo")
 myEntity:give(BarComponent, "bar")
 myEntity:remove(FooComponent)
-myEntity:check()
+myEntity:apply()
 
 -- Has and Get examples
 print(myEntity:has(FooComponent)) -- false
