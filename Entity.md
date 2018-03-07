@@ -12,11 +12,11 @@ Entities are collections of Components.
 
 `entity:apply()` Applies the changes from :give'ing and :remove'ing.
 
+`entity:destroy()` Destroys the Entity.
+
 `component = entity:get(Component)` Gets the component from the Entity.
 
 `hasComponent = entity:has(Component)` Returns true if the Entity has the Component.
-
-**Chaining:** :give, :remove and :apply return the entity, and thus can be chained.
 
 ### Examples
 
@@ -41,9 +41,16 @@ print(myEntity:has(FooComponent)) -- false
 print(myEntity:has(BarComponent)) -- true
 
 local barComponent = myEntity:get(BarComponent)
+
+-- Destorying the Entity
+myEntity:destroy()
 ```
 
 # Notes
 
-## Entity:apply()
+**Entity:apply()** Will trigger Fluid to check the Entity against all pools again. Use it after finalizing all your changes.
+
+Additionally, component removal done with :remove will only be applied after :apply is called.
+
+**Chaining:** :give, :remove, :apply and :destroy return the entity, and thus can be chained.
 
