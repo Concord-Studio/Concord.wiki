@@ -3,11 +3,11 @@
 Fluid is a feature-complete ECS library for Love2D.
 
 It contains:
-* Entities 
+* Entities
+* Components
 * Systems
 * Instances 
 * Pools
-* Event Managers
 
 It was designed with performance in mind and allows for clean and well written code.
 
