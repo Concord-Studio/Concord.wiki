@@ -4,29 +4,23 @@ Instances are your 'worlds' in Fluid. They contain your systems and they contain
 They can be built upon to even act as scenes.
 
 ### API
-```
-instance = Instance()
--- Or
-instance = Instance.new()
-```
-Creates a new Instance.
+`instance = Instance()` Creates a new Instance.
 
-```
-instance:addEntity(entity)
-```
-Add an Entity to the Instance.
+`instance = Instance.new()` Alternative constructor.
 
-```
-instance:removeEntity(entity)
-```
-Remove an Entity from the Instance.
+`instance:addEntity(entity)` Add an Entity to the Instance.
 
-```
-instance:addSystem(system, eventName)
-```
-Add an System to the Instance by the event name.
+`instance:removeEntity(entity)` Marks an Entity as removed in the Instance.
 
-```
-instance:removeSystem(system)
-```
-Remove an System from the Instance.
+`instance:flush()` Removes all marked Entities in the Instance.
+
+`instance:addSystem(system, eventName, callback, enable)` Add an System to the Instance by the event name.
+Can optionally specify the callback function, will default to 'eventName'.
+
+`instance:enableSystem(system)` Enables a System in the Instance.
+
+`instance:disableSystem(system)` Disables a System in the Instance.
+
+`instance:setSystem(system, enable)` Sets a System in the Instance to the desired state.
+
+`instance:emit(eventName, ...)` Emits an Event.
