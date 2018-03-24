@@ -42,7 +42,7 @@ print(myEntity:has(BarComponent)) -- true
 
 local barComponent = myEntity:get(BarComponent)
 
--- Destorying the Entity
+-- Destroying the Entity
 myEntity:destroy()
 ```
 
