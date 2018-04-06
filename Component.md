@@ -29,10 +29,10 @@ Internal function. Creates and populates a Bag.
 ### Examples
 ```lua
 -- Acquiring the Component module
-local Fluid     = require("fluid")
-local Component = Fluid.component
+local Concord   = require("concord")
+local Component = Concord.component
 -- Or
-local Component = require("fluid.component")
+local Component = require("concord.component")
 
 -- Creating a new Component
 local myComponent = Component(function(e, foo)
