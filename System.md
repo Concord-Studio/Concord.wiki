@@ -33,7 +33,7 @@ local BarComponent = Component(function(e, bar) e.bar = bar end)
 local DummyEntity  = Entity():give(FooComponent, "foo"):give(BarComponent, "bar")
 
 -- Creating a new System Class
-local System = require("fluid.system")
+local System = require("concord.system")
 local MySystem = System({FooComponent})
 
 function MySystem:init(message)
