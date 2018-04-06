@@ -1,6 +1,6 @@
-# Fluid
+# Concord
 
-Fluid is a feature-complete ECS library for Love2D.
+Concord is a feature-complete ECS library for Love2D.
 
 It contains:
 * Entities
@@ -12,7 +12,7 @@ It contains:
 It was designed with performance in mind and allows for clean and well written code.
 
 
-Fluid is not yet complete.
+Concord is not yet complete.
 There may be bugs or mistakes.
 
 Please report any problems you find on the "Issues" tab.
