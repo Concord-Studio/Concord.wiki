@@ -27,14 +27,9 @@ Creates a new Component.
 Internal function. Creates and populates a Bag.
 
 ### Examples
-```lua
--- Acquiring the Component module
-local Concord   = require("concord")
-local Component = Concord.component
--- Or
+-- Creating a new Component
 local Component = require("concord.component")
 
--- Creating a new Component
 local myComponent = Component(function(e, foo)
   e.foo = foo
 end)
