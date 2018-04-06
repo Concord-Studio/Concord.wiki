@@ -1,6 +1,6 @@
 #Instance
 
-Instances are your 'worlds' in Fluid. They contain your systems and they contain your entities.
+Instances are your 'worlds' in Concord. They contain your systems and they contain your entities.
 They can be built upon to even act as scenes.
 
 ### API
@@ -29,7 +29,7 @@ Can optionally specify the callback function, will default to 'eventName'.
 ### Examples
 
 ```lua
-local Instance = require("fluid.instance")
+local Instance = require("concord.instance")
 local myInstance = Instance()
 
 -- Creating a dummy Entity and System for demonstrational purposes
