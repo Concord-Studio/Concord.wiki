@@ -22,7 +22,7 @@ Entities are collections of Components.
 
 ```lua
 -- Creating a new Entity
-local Entity = require("fluid.entity")
+local Entity = require("concord.entity")
 local myEntity = Entity()
 
 -- Creating some dummy Components for demonstrational purposes
