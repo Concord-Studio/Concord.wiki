@@ -12,13 +12,13 @@ In this explanation, "Components" will refer to the constructors, while "Bags" w
 Components are data bags that are attached to an Entity.
 Generally, each Entity will have it's own Bag from a Component.
 
-Components may contain functionality to modify their own values as well. Bags can optionally inherit these.
+Components may contain functionality to modify their own values as well.
 
 ### API
 ```
-component = Component(populate, inherit)
+component = Component(populate)
 -- Or
-component = Component.new(populate, inherit)
+component = Component.new(populate)
 ```
 
 Creates a new Component.
@@ -31,16 +31,13 @@ Internal function. Creates and populates a Bag.
 -- Creating a new Component
 local Component = require("concord.component")
 
-local myComponent = Component(function(e, foo)
-  e.foo = foo
-end)
-
--- Creating a Component with functionality
+-- Creating a Component
 local Position = Component(function(e, x, y)
   e.x = x
   e.y = y
-end, true) -- We are inheriting the Component's functions now
+end)
 
+-- Giving out Component some functionality
 function Position:translate(dx, dy)
   self.x = self.x + dx
   self.y = self.y + dy
