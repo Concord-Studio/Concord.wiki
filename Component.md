@@ -1,16 +1,7 @@
 # Component
 
-**Note:**  For efficieny sake Components come in 2 types:
-1. Components. These are custom defined constructors for:
-2. Data bags. These hold the data and are attached to entities.
-
-In this explanation, "Components" will refer to the constructors, while "Bags" will refer to the data bags created from them.
-
-***
-
-
 Components are data bags that are attached to an Entity.
-Generally, each Entity will have it's own Bag from a Component.
+A Component will generally only be attached to a single Entity
 
 Components may contain functionality to modify their own values as well.
 
@@ -20,11 +11,6 @@ component = Component(populate)
 -- Or
 component = Component.new(populate)
 ```
-
-Creates a new Component.
-
-`bag = component.__initialize(v1, v2, ...)`
-Internal function. Creates and populates a Bag.
 
 ### Examples
 ```lua
