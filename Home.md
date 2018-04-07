@@ -12,8 +12,8 @@ It contains:
 It was designed with performance in mind and allows for clean and well written code.
 
 
-Concord is not yet complete.
-There may be bugs or mistakes.
+Concord is currently considered stable. There shouldn't be many changes API wise.
+Concord has been tested a lot, but there may still be some hidden bugs.
 
 Please report any problems you find on the "Issues" tab.
 
