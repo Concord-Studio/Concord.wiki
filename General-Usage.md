@@ -28,7 +28,7 @@ local Concord = require("concord").init({
 
 -- Create a new Instance to work with
 local Instance = require("concord.instance")
-local myInstance = Instance(
+local myInstance = Instance()
 
 -- Add the Instance to concord to make it active
 Concord.addInstance(myInstance)
