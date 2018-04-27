@@ -48,7 +48,7 @@ myEntity:destroy()
 
 # Notes
 
-**Entity:apply()** Will trigger Fluid to check the Entity against all pools again. Use it after finalizing all your changes.
+**Entity:apply()** Will trigger Concord to check the Entity against all pools again. Use it after finalizing all your changes.
 
 Additionally, component removal done with :remove will only be applied after :apply is called.
 
