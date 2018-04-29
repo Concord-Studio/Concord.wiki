@@ -66,4 +66,7 @@ myInstance:setSystem(mySystem, "draw", "custom", true)
 -- Emitting an Event
 myInstance:emit("update", love.timer.getDelta())
 myInstance:emit("draw")
+
+-- Remove all Entities
+myInstance:clear()
 ```
