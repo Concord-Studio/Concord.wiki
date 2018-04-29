@@ -26,6 +26,8 @@ Can optionally specify the callback function, will default to 'eventName'.
 
 `instance:emit(eventName, ...)` Emits an event and propagates the arguments.
 
+`instance:clear()` Removes all Entities from the Instance.
+
 ### Examples
 
 ```lua
