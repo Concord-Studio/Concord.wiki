@@ -15,6 +15,7 @@ Entities are collections of Components.
 `entity:destroy()` Destroys the Entity.
 
 `component = entity:get(Component)` Gets the component from the Entity.
+
 `component = entity[Component]` Works as well.
 
 `hasComponent = entity:has(Component)` Returns true if the Entity has the Component.
