@@ -24,6 +24,10 @@ More information about pools down below.
 `system:entityRemovedFrom(e, pool)` Overwriteable function that gets called when an Entity was removed from a pool of the System.
 More information about pools down below.
 
+`system:enabledCallback(callbackName` Overwriteable function that gets called when a System's callback is enabled.
+
+`system:disabledCallback(callbackName` Overwriteable function that gets called when a System's callback is disabled.
+
 ### Examples
 
 ```lua
