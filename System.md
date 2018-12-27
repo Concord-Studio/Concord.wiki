@@ -53,7 +53,7 @@ function MySystem:update(dt)
    for i = 1, self.pool.size do
       e = self.pool:get(i)
 
-      local fooComponent = e:get(fooComponent)
+      local fooComponent = e:get(FooComponent)
       print(fooComponent.foo)
    end
 
