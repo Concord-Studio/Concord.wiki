@@ -23,7 +23,7 @@ local Position = Component(function(e, x, y)
   e.y = y
 end)
 
--- Giving out Component some functionality
+-- Giving our Component some functionality
 function Position:translate(dx, dy)
   self.x = self.x + dx
   self.y = self.y + dy
